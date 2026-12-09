@@ -336,6 +336,16 @@
       .track-name { font-weight: 700; font-size: 1.05rem; }
       .track-desc { color: var(--on-deep-soft); font-size: .93rem; }
       .episode-inner .btn { margin-top: 24px; }
+      .episode-player {
+        margin-top: 28px;
+        background: rgba(246, 234, 214, .08);
+        border: 1px solid rgba(246, 234, 214, .2);
+        border-radius: var(--radius);
+        padding: 20px 22px;
+      }
+      .episode-player p { margin: 0 0 12px; font-weight: 800; font-size: 1.08rem; }
+      .episode-player p .dur { color: var(--on-deep-soft); font-weight: 500; font-size: .92rem; }
+      .episode-player audio { width: 100%; display: block; }
 
       /* ---------- Tehran feature ---------- */
       .feature {
@@ -391,6 +401,16 @@
           <span class="ticker-item">به‌زودی؛ برنامه‌ها را از همین‌جا، زنده می‌شنوید</span><span class="ticker-sep"></span>
           <span class="ticker-item">زمان نخستین پخش زنده در اینستاگرام رادیو اعلام می‌شود</span><span class="ticker-sep"></span>
           <span class="ticker-item"><span dir="ltr">@radiokhatazad</span></span><span class="ticker-sep"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= Full Episode 1 Player (top, directly below live ticker) ======= -->
+    <div class="episode-band" style="margin-top: 0;">
+      <div class="wrap episode-inner" style="padding: 26px 0 30px;">
+        <div class="episode-player" style="margin-top: 0;">
+          <p>نسخه کامل قسمت اول را اینجا گوش کنید <span class="dur">— مدت: ۴۰ دقیقه و ۴۳ ثانیه</span></p>
+          <audio controls preload="metadata" src="episode1-64k.mp3" aria-label="پخش نسخه کامل قسمت اول رادیو خط آزاد">مرورگر شما پخش صوت را پشتیبانی نمی‌کند.</audio>
         </div>
       </div>
     </div>
